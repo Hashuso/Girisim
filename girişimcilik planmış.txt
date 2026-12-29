@@ -1,0 +1,12 @@
+Konumlar:
+
+1.oda
+2.apartman
+3.ara sokak
+4.bahçe
+5.ana cadde
+6.tramvay
+
+Senaryo:
+
+Yayıncı olan ana karakterimiz leyla yayın sırasında şüpheli bir mesaj alır. Mesajın içeriğinde evinin adresi ile odasının camının olduğu bir fotoğraf vardır ve altına bir not düşülmüştür."Seni buldum.". Bir anda bütün apartmanın elektrikleri kesilir ve apartman panik yapmaya başlar. Leyla hızlıca kapıya doğru koşar ama tüm kapılar kilitlidir _bulmaca1_ leyla bir şekilde yangın merdivenine girmeyi başarır ama merdivenin çıkışındaki tırmanma merdiveninin kiidi sıkışmıştır. Leylanın yapabileceği tek şey apartmanın iç kısmına geri dönmektir.  _bulmaca2_  leyla apartmanın kapısını açmayı başarır ve dışarı çıkar. Takipçimiz leylanın apartmandan çıktığını farkeder ve kovalamaya başlar. _kovalamaca1_ Leyla kendisini zorla bir bahçeye atar ama bu seferde bahçede sıkışmıştır _ bulmaca3_.Leyla bahçeden çıkmanın yolunu bulur ve sonunda ana caddeye ulaşır. Artık tek yapması gereken caddenin sonunaki tramvay durağına yetişip tramvayla kaçmaktır. Takipcimiz leylayı bulur ve kovalamaya başlar _kovalamaca2_. Leyla takipçiyi atlatır ve son anda tramvaya yetişip kaçar.
